@@ -6,21 +6,16 @@ Deferred work, with enough context to pick up cold.
 
 ## 1 · Redesign the home page around two products
 
-`index.html` is a redirect stub that sends visitors straight to `install.html`,
-the Xadd-in install page. That made sense when the site carried one product. It
-now carries two, so the front door privileges one of them.
-
-`install.html` currently ends with a products band naming both, which covers the
-gap but is not the same as a home page. The redesign should give Xadd-in and
-ScrapeX equal footing and let `install.html` go back to being only an install
-page.
+`index.html` and `install.html` both redirect to the X-addin guide on
+[Muhammad Bayoumi’s site](https://muhammadbayoumi.github.io/x-addin.html).
+A future home page should give X-addin and ScrapeX equal footing while keeping
+`install.html` as a redirect for existing bookmarks.
 
 Touch points when this happens:
 
 - `index.html` — becomes a real page instead of a `<meta refresh>` stub
 - `vite.config.js` — `main` input already points at `index.html`; `isIndex` in
   the Handlebars context drives `activeHome`
-- `install.html` — remove the products band appended at its end
 - `src/partials/navbar.html` — the brand links to `installUrl`; it would point
   at the new home instead
 - i18n keys `home_products_*`, `home_addin_*`, `home_scrapex_*` already exist in

@@ -71,7 +71,7 @@ export default defineConfig(({ command }) => ({
 
           // Page URLs
           homeUrl:    'index.html',
-          installUrl: 'install.html',
+          installUrl: 'https://muhammadbayoumi.github.io/x-addin.html',
           aboutUrl:   'about.html',
           newsletterUrl: 'join-newsletter.html',
           helpUrl:    'help-center.html',
